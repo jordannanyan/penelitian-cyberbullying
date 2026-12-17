@@ -1,0 +1,7 @@
+Jumlah data                     : 7000
+Rata-rata kata sebelum          : 18.31
+Rata-rata kata sesudah          : 13.21
+Ukuran kosakata sebelum         : 28990
+Ukuran kosakata sesudah         : 10582
+Kata yang diubah normalisasi    : 17.7%
+Teks kosong setelah diproses    : 0

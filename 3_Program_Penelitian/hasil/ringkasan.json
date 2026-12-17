@@ -1,0 +1,58 @@
+{
+  "jumlah_data": 7000,
+  "data_latih": 5600,
+  "data_uji": 1400,
+  "jumlah_fitur_tfidf": 4317,
+  "recall_tertinggi": "SMOTE-ENN",
+  "f1_tertinggi": "Borderline-SMOTE",
+  "hasil": [
+    {
+      "Skenario": "Baseline",
+      "Accuracy": 0.8614,
+      "Precision": 0.8363,
+      "Recall": 0.669,
+      "F1-Score": 0.7434,
+      "ROC-AUC": 0.8952,
+      "TP": 281,
+      "FN": 139,
+      "FP": 55,
+      "TN": 925
+    },
+    {
+      "Skenario": "SMOTE",
+      "Accuracy": 0.8514,
+      "Precision": 0.7775,
+      "Recall": 0.7071,
+      "F1-Score": 0.7406,
+      "ROC-AUC": 0.8932,
+      "TP": 297,
+      "FN": 123,
+      "FP": 85,
+      "TN": 895
+    },
+    {
+      "Skenario": "Borderline-SMOTE",
+      "Accuracy": 0.8529,
+      "Precision": 0.773,
+      "Recall": 0.7214,
+      "F1-Score": 0.7463,
+      "ROC-AUC": 0.8946,
+      "TP": 303,
+      "FN": 117,
+      "FP": 89,
+      "TN": 891
+    },
+    {
+      "Skenario": "SMOTE-ENN",
+      "Accuracy": 0.8364,
+      "Precision": 0.7045,
+      "Recall": 0.7833,
+      "F1-Score": 0.7418,
+      "ROC-AUC": 0.8886,
+      "TP": 329,
+      "FN": 91,
+      "FP": 138,
+      "TN": 842
+    }
+  ]
+}

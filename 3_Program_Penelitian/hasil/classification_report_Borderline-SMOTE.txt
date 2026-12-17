@@ -1,0 +1,15 @@
+Skenario: Borderline-SMOTE
+Distribusi data latih: {'Skenario': 'Borderline-SMOTE', 'Non-Cyberbullying': 3920, 'Cyberbullying': 3920, 'Total': 7840}
+
+                   precision    recall  f1-score   support
+
+Non-Cyberbullying     0.8839    0.9092    0.8964       980
+    Cyberbullying     0.7730    0.7214    0.7463       420
+
+         accuracy                         0.8529      1400
+        macro avg     0.8284    0.8153    0.8213      1400
+     weighted avg     0.8506    0.8529    0.8514      1400
+
+Confusion matrix [[TN FP] [FN TP]]:
+[[891  89]
+ [117 303]]

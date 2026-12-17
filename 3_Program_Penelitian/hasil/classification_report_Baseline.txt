@@ -1,0 +1,15 @@
+Skenario: Baseline
+Distribusi data latih: {'Skenario': 'Baseline', 'Non-Cyberbullying': 3920, 'Cyberbullying': 1680, 'Total': 5600}
+
+                   precision    recall  f1-score   support
+
+Non-Cyberbullying     0.8694    0.9439    0.9051       980
+    Cyberbullying     0.8363    0.6690    0.7434       420
+
+         accuracy                         0.8614      1400
+        macro avg     0.8528    0.8065    0.8242      1400
+     weighted avg     0.8594    0.8614    0.8566      1400
+
+Confusion matrix [[TN FP] [FN TP]]:
+[[925  55]
+ [139 281]]

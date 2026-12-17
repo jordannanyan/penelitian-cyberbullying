@@ -1,0 +1,8 @@
+                   precision    recall  f1-score   support
+
+Non-Cyberbullying     0.7963    0.8543    0.8243       700
+    Cyberbullying     0.8428    0.7814    0.8110       700
+
+         accuracy                         0.8179      1400
+        macro avg     0.8196    0.8179    0.8176      1400
+     weighted avg     0.8196    0.8179    0.8176      1400

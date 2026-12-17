@@ -1,0 +1,13 @@
+Model 1,Model 2,Data,hanya model 1 benar,hanya model 2 benar,p-value,p-value (Holm),Signifikan
+Baseline,SMOTE,semua teks (accuracy),43,29,0.12491820036864004,0.3747546011059201,tidak
+Baseline,SMOTE,teks cyberbullying (recall),9,25,0.00904118549078703,0.01808237098157406,ya
+Baseline,Borderline-SMOTE,semua teks (accuracy),46,34,0.21851803947870374,0.4370360789574075,tidak
+Baseline,Borderline-SMOTE,teks cyberbullying (recall),9,31,0.0006795482549932785,0.0020386447649798356,ya
+Baseline,SMOTE-ENN,semua teks (accuracy),87,52,0.003770303080063423,0.022621818480380536,ya
+Baseline,SMOTE-ENN,teks cyberbullying (recall),2,50,6.123990203832363e-13,3.674394122299418e-12,ya
+SMOTE,Borderline-SMOTE,semua teks (accuracy),26,28,0.8919231511047488,0.8919231511047488,tidak
+SMOTE,Borderline-SMOTE,teks cyberbullying (recall),9,15,0.30745625495910645,0.30745625495910645,tidak
+SMOTE,SMOTE-ENN,semua teks (accuracy),58,37,0.03960823767054588,0.17307685269093323,tidak
+SMOTE,SMOTE-ENN,teks cyberbullying (recall),2,34,1.941225491464138e-08,9.70612745732069e-08,ya
+Borderline-SMOTE,SMOTE-ENN,semua teks (accuracy),66,43,0.03461537053818665,0.17307685269093323,tidak
+Borderline-SMOTE,SMOTE-ENN,teks cyberbullying (recall),8,34,6.87711149112147e-05,0.0002750844596448588,ya

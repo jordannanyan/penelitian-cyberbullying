@@ -1,0 +1,15 @@
+Skenario: SMOTE
+Distribusi data latih: {'Skenario': 'SMOTE', 'Non-Cyberbullying': 3920, 'Cyberbullying': 3920, 'Total': 7840}
+
+                   precision    recall  f1-score   support
+
+Non-Cyberbullying     0.8792    0.9133    0.8959       980
+    Cyberbullying     0.7775    0.7071    0.7406       420
+
+         accuracy                         0.8514      1400
+        macro avg     0.8283    0.8102    0.8183      1400
+     weighted avg     0.8487    0.8514    0.8493      1400
+
+Confusion matrix [[TN FP] [FN TP]]:
+[[895  85]
+ [123 297]]

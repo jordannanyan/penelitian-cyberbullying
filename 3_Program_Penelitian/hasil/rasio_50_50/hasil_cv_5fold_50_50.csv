@@ -1,0 +1,5 @@
+Skenario,Accuracy (mean),Accuracy (std),Precision (mean),Precision (std),Recall (mean),Recall (std),F1-Score (mean),F1-Score (std),ROC-AUC (mean),ROC-AUC (std)
+Baseline,0.8206,0.0122,0.8388,0.0119,0.7937,0.0184,0.8155,0.0135,0.9005,0.0084
+SMOTE,0.8206,0.0122,0.8388,0.0119,0.7937,0.0184,0.8155,0.0135,0.9005,0.0084
+Borderline-SMOTE,0.8206,0.0122,0.8388,0.0119,0.7937,0.0184,0.8155,0.0135,0.9005,0.0084
+SMOTE-ENN,0.807,0.0163,0.808,0.0221,0.8063,0.0174,0.8069,0.0153,0.889,0.0089

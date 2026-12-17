@@ -1,0 +1,85 @@
+Bagian,Variasi,Skenario,accuracy,precision,recall,f1,roc_auc
+1.ENN,"all, euclidean -> non=95 cb=3701",SMOTE-ENN,0.3559,0.3186,0.9935,0.4819,0.6048
+1.ENN,"all, cosine -> non=1996 cb=3254",SMOTE-ENN,0.7998,0.6378,0.7738,0.6989,0.8732
+1.ENN,"mode, euclidean -> non=252 cb=3913",SMOTE-ENN,0.4204,0.3447,0.9756,0.5068,0.6926
+1.ENN,"mode, cosine -> non=2784 cb=3705",SMOTE-ENN,0.8259,0.6955,0.7476,0.7205,0.8861
+2.TFIDF,unigram,Baseline,0.8468,0.8187,0.6286,0.7111,0.8899
+2.TFIDF,unigram,SMOTE,0.8414,0.771,0.6708,0.7174,0.8916
+2.TFIDF,unigram+bigram,Baseline,0.8443,0.8112,0.6274,0.7073,0.8889
+2.TFIDF,unigram+bigram,SMOTE,0.8454,0.786,0.6655,0.7205,0.8927
+2.TFIDF,sublinear,Baseline,0.8484,0.824,0.6292,0.7134,0.8906
+2.TFIDF,sublinear,SMOTE,0.8445,0.7809,0.6696,0.721,0.8926
+2.TFIDF,bigram+sublinear,Baseline,0.8454,0.8084,0.6351,0.7112,0.8898
+2.TFIDF,bigram+sublinear,SMOTE,0.85,0.7968,0.6714,0.7286,0.8953
+3.XGB,n=300 lr=0.1 depth=6 colsample=1.0,Baseline,0.843,0.8411,0.5881,0.6921,0.8872
+3.XGB,n=300 lr=0.1 depth=6 colsample=1.0,SMOTE,0.8404,0.7801,0.6524,0.7104,0.8859
+3.XGB,n=300 lr=0.1 depth=6 colsample=0.3,Baseline,0.8432,0.8537,0.5762,0.688,0.8865
+3.XGB,n=300 lr=0.1 depth=6 colsample=0.3,SMOTE,0.8421,0.7861,0.6512,0.7122,0.8856
+3.XGB,n=300 lr=0.1 depth=10 colsample=1.0,Baseline,0.8445,0.8164,0.622,0.7059,0.8897
+3.XGB,n=300 lr=0.1 depth=10 colsample=1.0,SMOTE,0.8405,0.77,0.6685,0.7155,0.8915
+3.XGB,n=300 lr=0.1 depth=10 colsample=0.3,Baseline,0.8462,0.8309,0.6125,0.7051,0.8887
+3.XGB,n=300 lr=0.1 depth=10 colsample=0.3,SMOTE,0.847,0.7871,0.672,0.725,0.8923
+3.XGB,n=300 lr=0.2 depth=6 colsample=1.0,Baseline,0.8425,0.8042,0.628,0.7052,0.8883
+3.XGB,n=300 lr=0.2 depth=6 colsample=1.0,SMOTE,0.84,0.7641,0.675,0.7167,0.8902
+3.XGB,n=300 lr=0.2 depth=6 colsample=0.3,Baseline,0.8441,0.8137,0.6232,0.7058,0.8887
+3.XGB,n=300 lr=0.2 depth=6 colsample=0.3,SMOTE,0.8416,0.7663,0.6792,0.7201,0.8929
+3.XGB,n=300 lr=0.2 depth=10 colsample=1.0,Baseline,0.8371,0.7768,0.6417,0.7027,0.8826
+3.XGB,n=300 lr=0.2 depth=10 colsample=1.0,SMOTE,0.8371,0.7526,0.6815,0.7152,0.8888
+3.XGB,n=300 lr=0.2 depth=10 colsample=0.3,Baseline,0.8445,0.8003,0.6417,0.7122,0.8848
+3.XGB,n=300 lr=0.2 depth=10 colsample=0.3,SMOTE,0.8418,0.7617,0.6881,0.7229,0.8919
+3.XGB,n=300 lr=0.3 depth=6 colsample=1.0,Baseline,0.838,0.7793,0.6423,0.704,0.8829
+3.XGB,n=300 lr=0.3 depth=6 colsample=1.0,SMOTE,0.8371,0.7502,0.6857,0.7164,0.8861
+3.XGB,n=300 lr=0.3 depth=6 colsample=0.3,Baseline,0.84,0.7908,0.6345,0.7041,0.8844
+3.XGB,n=300 lr=0.3 depth=6 colsample=0.3,SMOTE,0.84,0.7567,0.6881,0.7207,0.8906
+3.XGB,n=300 lr=0.3 depth=10 colsample=1.0,Baseline,0.8343,0.7679,0.6417,0.699,0.8733
+3.XGB,n=300 lr=0.3 depth=10 colsample=1.0,SMOTE,0.8288,0.7301,0.6815,0.7049,0.8797
+3.XGB,n=300 lr=0.3 depth=10 colsample=0.3,Baseline,0.8395,0.7768,0.6524,0.7091,0.8773
+3.XGB,n=300 lr=0.3 depth=10 colsample=0.3,SMOTE,0.837,0.744,0.6964,0.7193,0.8872
+3.XGB,n=500 lr=0.1 depth=6 colsample=1.0,Baseline,0.8468,0.8187,0.6286,0.7111,0.8899
+3.XGB,n=500 lr=0.1 depth=6 colsample=1.0,SMOTE,0.8414,0.771,0.6708,0.7174,0.8916
+3.XGB,n=500 lr=0.1 depth=6 colsample=0.3,Baseline,0.8462,0.8291,0.6143,0.7056,0.8908
+3.XGB,n=500 lr=0.1 depth=6 colsample=0.3,SMOTE,0.8448,0.779,0.6744,0.7228,0.8925
+3.XGB,n=500 lr=0.1 depth=10 colsample=1.0,Baseline,0.8423,0.7931,0.6423,0.7096,0.8872
+3.XGB,n=500 lr=0.1 depth=10 colsample=1.0,SMOTE,0.8412,0.7617,0.6857,0.7217,0.8916
+3.XGB,n=500 lr=0.1 depth=10 colsample=0.3,Baseline,0.8457,0.8124,0.6315,0.7106,0.8886
+3.XGB,n=500 lr=0.1 depth=10 colsample=0.3,SMOTE,0.8439,0.7699,0.6851,0.7249,0.8945
+3.XGB,n=500 lr=0.2 depth=6 colsample=1.0,Baseline,0.8396,0.7863,0.6393,0.7052,0.8835
+3.XGB,n=500 lr=0.2 depth=6 colsample=1.0,SMOTE,0.8407,0.7559,0.6929,0.723,0.89
+3.XGB,n=500 lr=0.2 depth=6 colsample=0.3,Baseline,0.8421,0.7931,0.6411,0.709,0.8868
+3.XGB,n=500 lr=0.2 depth=6 colsample=0.3,SMOTE,0.8432,0.7613,0.6958,0.727,0.8922
+3.XGB,n=500 lr=0.2 depth=10 colsample=1.0,Baseline,0.8348,0.7685,0.6435,0.7002,0.8756
+3.XGB,n=500 lr=0.2 depth=10 colsample=1.0,SMOTE,0.8327,0.7398,0.6821,0.7098,0.8834
+3.XGB,n=500 lr=0.2 depth=10 colsample=0.3,Baseline,0.835,0.7707,0.6405,0.6996,0.8791
+3.XGB,n=500 lr=0.2 depth=10 colsample=0.3,SMOTE,0.8366,0.7442,0.694,0.7181,0.886
+3.XGB,n=500 lr=0.3 depth=6 colsample=1.0,Baseline,0.837,0.7741,0.6446,0.7034,0.877
+3.XGB,n=500 lr=0.3 depth=6 colsample=1.0,SMOTE,0.8314,0.736,0.6833,0.7086,0.883
+3.XGB,n=500 lr=0.3 depth=6 colsample=0.3,Baseline,0.8352,0.7683,0.6452,0.7013,0.8784
+3.XGB,n=500 lr=0.3 depth=6 colsample=0.3,SMOTE,0.8375,0.7436,0.7,0.721,0.8869
+3.XGB,n=500 lr=0.3 depth=10 colsample=1.0,Baseline,0.8293,0.7563,0.6357,0.6906,0.8651
+3.XGB,n=500 lr=0.3 depth=10 colsample=1.0,SMOTE,0.823,0.7178,0.6756,0.696,0.8749
+3.XGB,n=500 lr=0.3 depth=10 colsample=0.3,Baseline,0.8311,0.7563,0.6446,0.6959,0.8705
+3.XGB,n=500 lr=0.3 depth=10 colsample=0.3,SMOTE,0.8312,0.7326,0.6893,0.7103,0.8806
+3.XGB,n=800 lr=0.1 depth=6 colsample=1.0,Baseline,0.8429,0.7947,0.6423,0.7103,0.8874
+3.XGB,n=800 lr=0.1 depth=6 colsample=1.0,SMOTE,0.8434,0.7659,0.6887,0.7252,0.8914
+3.XGB,n=800 lr=0.1 depth=6 colsample=0.3,Baseline,0.8464,0.8099,0.6381,0.7137,0.8889
+3.XGB,n=800 lr=0.1 depth=6 colsample=0.3,SMOTE,0.8448,0.7714,0.6863,0.7263,0.894
+3.XGB,n=800 lr=0.1 depth=10 colsample=1.0,Baseline,0.8364,0.7729,0.644,0.7025,0.8805
+3.XGB,n=800 lr=0.1 depth=10 colsample=1.0,SMOTE,0.8375,0.7496,0.6887,0.7178,0.8882
+3.XGB,n=800 lr=0.1 depth=10 colsample=0.3,Baseline,0.8407,0.7864,0.644,0.7081,0.8829
+3.XGB,n=800 lr=0.1 depth=10 colsample=0.3,SMOTE,0.8414,0.7574,0.694,0.7243,0.8906
+3.XGB,n=800 lr=0.2 depth=6 colsample=1.0,Baseline,0.8361,0.7726,0.6429,0.7017,0.8783
+3.XGB,n=800 lr=0.2 depth=6 colsample=1.0,SMOTE,0.8362,0.7442,0.6923,0.7173,0.8847
+3.XGB,n=800 lr=0.2 depth=6 colsample=0.3,Baseline,0.8343,0.7678,0.6417,0.6991,0.88
+3.XGB,n=800 lr=0.2 depth=6 colsample=0.3,SMOTE,0.837,0.7442,0.697,0.7197,0.8871
+3.XGB,n=800 lr=0.2 depth=10 colsample=1.0,Baseline,0.8255,0.7471,0.6327,0.6851,0.8677
+3.XGB,n=800 lr=0.2 depth=10 colsample=1.0,SMOTE,0.8255,0.7264,0.6714,0.6977,0.8767
+3.XGB,n=800 lr=0.2 depth=10 colsample=0.3,Baseline,0.8307,0.7589,0.6387,0.6936,0.8717
+3.XGB,n=800 lr=0.2 depth=10 colsample=0.3,SMOTE,0.8307,0.731,0.6893,0.7094,0.8797
+3.XGB,n=800 lr=0.3 depth=6 colsample=1.0,Baseline,0.8295,0.7559,0.6375,0.6916,0.8709
+3.XGB,n=800 lr=0.3 depth=6 colsample=1.0,SMOTE,0.828,0.727,0.6833,0.7045,0.8763
+3.XGB,n=800 lr=0.3 depth=6 colsample=0.3,Baseline,0.8273,0.7492,0.6381,0.6891,0.8714
+3.XGB,n=800 lr=0.3 depth=6 colsample=0.3,SMOTE,0.8316,0.7294,0.6976,0.713,0.8809
+3.XGB,n=800 lr=0.3 depth=10 colsample=1.0,Baseline,0.8225,0.743,0.6244,0.6784,0.8583
+3.XGB,n=800 lr=0.3 depth=10 colsample=1.0,SMOTE,0.8179,0.7088,0.6673,0.6873,0.8694
+3.XGB,n=800 lr=0.3 depth=10 colsample=0.3,Baseline,0.8248,0.7449,0.6327,0.6841,0.8635
+3.XGB,n=800 lr=0.3 depth=10 colsample=0.3,SMOTE,0.8248,0.7214,0.678,0.699,0.8754

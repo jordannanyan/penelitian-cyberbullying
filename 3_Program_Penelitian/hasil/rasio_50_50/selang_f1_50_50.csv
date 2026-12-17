@@ -1,0 +1,5 @@
+Skenario,F1_bawah,F1_atas,Recall_bawah,Recall_atas,dF1_bawah,dF1_atas,dRecall_bawah,dRecall_atas
+Baseline,0.7884,0.8331,0.7493,0.811,0.0,0.0,0.0,0.0
+SMOTE,0.7884,0.8331,0.7493,0.811,0.0,0.0,0.0,0.0
+Borderline-SMOTE,0.7884,0.8331,0.7493,0.811,0.0,0.0,0.0,0.0
+SMOTE-ENN,0.7864,0.8309,0.766,0.8274,-0.0183,0.0144,-0.0059,0.0377
